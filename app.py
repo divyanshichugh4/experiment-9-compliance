@@ -3,7 +3,7 @@ import logging
 
 APP_NAME = "Compliance Demo"
 
-DEBUG = False
+DEBUG = True
 
 USERNAME = os.getenv("APP_USERNAME")
 PASSWORD = os.getenv("APP_PASSWORD")
